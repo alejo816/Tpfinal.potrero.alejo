@@ -1,0 +1,72 @@
+root{
+  --c1:#f8e9d8; --c2:#eed3b6; --c3:#e3bf9d;
+  --crema:#fff8f1; --rosa:#fbe4da;
+  --marron:#7a5236; --msuave:#a97c58;
+  --sub:#c9976a; --texto:#4a3527; --borde:#f0dbc7;
+  --sombra:0 8px 20px rgba(122,82,54,.12); --radio:22px;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; padding:0 0 90px;
+  font-family:"Quicksand",sans-serif; font-size:1rem;
+  line-height:1.65; color:var(--texto);
+  background-image:
+    radial-gradient(circle at 15% 5%, rgba(255,255,255,.6), transparent 40%),
+    linear-gradient(170deg, var(--c1), var(--c2) 55%, var(--c3));
+}
+h1,h2,h3,h4,h5{
+  font-family:"Baloo 2",sans-serif; font-weight:700; color:var(--marron);
+  text-decoration:underline; text-decoration-color:var(--sub);
+  text-decoration-thickness:3px; text-underline-offset:6px;
+}
+h1{font-size:2rem;margin:0}
+h2{font-size:1.4rem}
+h3{font-size:1.15rem}
+.contenido{max-width:640px;margin:0 auto;padding:0 14px}
+.rail-social{
+  position:fixed;bottom:0;left:0;right:0;z-index:60;
+  display:flex;justify-content:center;gap:12px;padding:10px;
+  background:rgba(255,248,241,.97);border-top:2px solid var(--borde);
+}
+.rail-icon{
+  width:46px;height:46px;display:flex;align-items:center;justify-content:center;
+  border-radius:50%;background:var(--crema);color:var(--marron);
+  text-decoration:none;border:2px solid var(--borde);
+}
+.cabecera{
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  max-width:640px;margin:0 auto 14px;padding:14px;
+  background:rgba(255,248,241,.94);border:2px solid var(--borde);
+  border-radius:0 0 var(--radio) var(--radio);
+}
+.logo-img{width:58px;height:58px;object-fit:cover;border-radius:50%;border:3px solid #fff}
+.btn-inclusivo{border:2px solid var(--msuave);background:var(--crema);
+  color:var(--marron);border-radius:999px;padding:.4rem .85rem;cursor:pointer}
+.nav-recetas{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;
+  padding:10px 12px;background:rgba(255,248,241,.9);
+  border:2px dashed var(--c3);border-radius:var(--radio)}
+.btn-receta{background:var(--msuave);color:#fff;text-decoration:none;
+  font-size:.8rem;padding:.42rem .85rem;border-radius:999px;border:none}
+.carrusel-caja{border-radius:var(--radio);overflow:hidden;border:4px solid var(--crema)}
+.carrusel-img{height:230px;object-fit:cover;width:100%}
+.carrusel-texto{background:rgba(74,53,39,.65);border-radius:16px;padding:8px 14px}
+.carrusel-texto h5,.carrusel-texto p{color:#fff;margin:0}
+.tarjeta{background:var(--crema);border:2px solid var(--borde);
+  border-radius:var(--radio);padding:16px;margin-bottom:14px;
+  box-shadow:var(--sombra)}
+.tarjeta-rosa{background:var(--rosa)}
+.foto{display:block;margin:0 auto 12px;width:100%;height:190px;
+  border-radius:18px;object-fit:cover;border:3px solid #fff}
+.chico{font-size:.92rem;color:#6b5240}
+.lista-ingredientes,.lista-pasos{padding-left:1.1rem;margin:0}
+.video-caja{width:100%;aspect-ratio:16/9;border-radius:18px;
+  border:4px solid #fff;background:#000;object-fit:cover}
+.pie{margin-top:26px;padding:22px 0;background:rgba(255,248,241,.94);
+  border-top:3px solid var(--c3)}
+.creditos{text-align:center;font-size:.78rem;color:var(--msuave)}
+body.modo-inclusivo{font-size:1.14rem;line-height:1.85;letter-spacing:.4px}
+@media (min-width:760px){
+  body{padding-bottom:40px}
+  .contenido{max-width:900px}
+  .carrusel-img{height:380px}
+}
